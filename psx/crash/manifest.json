@@ -1,0 +1,270 @@
+{
+  "name": "Crash Bandicoot",
+  "file": "crash.zip",
+  "size": 544489048,
+  "md5": "46f7c431a52147cdf228969b27d944dc",
+  "partSize": 10485760,
+  "parts": [
+    {
+      "name": "crash.zip.part000",
+      "size": 10485760,
+      "md5": "766b02193c7b11d6e8a62645bbc30002"
+    },
+    {
+      "name": "crash.zip.part001",
+      "size": 10485760,
+      "md5": "9c812ed2bdd2c2120c0a13c4fd4c06ce"
+    },
+    {
+      "name": "crash.zip.part002",
+      "size": 10485760,
+      "md5": "9fbccff098a5519b5634ace0c90eae97"
+    },
+    {
+      "name": "crash.zip.part003",
+      "size": 10485760,
+      "md5": "085892d881683c41d468230da75f4664"
+    },
+    {
+      "name": "crash.zip.part004",
+      "size": 10485760,
+      "md5": "3f3ce1aba7fab8e52735c867dd93f15e"
+    },
+    {
+      "name": "crash.zip.part005",
+      "size": 10485760,
+      "md5": "e10eae40684d5566f88da952bf4bf46a"
+    },
+    {
+      "name": "crash.zip.part006",
+      "size": 10485760,
+      "md5": "bed941d24e5ae2c8e869599542491d13"
+    },
+    {
+      "name": "crash.zip.part007",
+      "size": 10485760,
+      "md5": "7d2c575e8cddb0adbfcb239897636f24"
+    },
+    {
+      "name": "crash.zip.part008",
+      "size": 10485760,
+      "md5": "eb94eeb3865b388ea5574e41e4b2d558"
+    },
+    {
+      "name": "crash.zip.part009",
+      "size": 10485760,
+      "md5": "808751d7d0978b8ee72888b35cdd8e19"
+    },
+    {
+      "name": "crash.zip.part010",
+      "size": 10485760,
+      "md5": "f29f251fb2c99b16f37559e3095a9d07"
+    },
+    {
+      "name": "crash.zip.part011",
+      "size": 10485760,
+      "md5": "f36b333a5b2abf592029564f82938a52"
+    },
+    {
+      "name": "crash.zip.part012",
+      "size": 10485760,
+      "md5": "ff41ffed204780757702e8d10119de9f"
+    },
+    {
+      "name": "crash.zip.part013",
+      "size": 10485760,
+      "md5": "cadfbd87baa8bfe35ceb72a17b7c16f3"
+    },
+    {
+      "name": "crash.zip.part014",
+      "size": 10485760,
+      "md5": "375d01a1cdbdbd30e2991506b42ed296"
+    },
+    {
+      "name": "crash.zip.part015",
+      "size": 10485760,
+      "md5": "ddb5292a404da04f5ce07aafca053623"
+    },
+    {
+      "name": "crash.zip.part016",
+      "size": 10485760,
+      "md5": "356a09d26f7a12928202c8f3f68dab40"
+    },
+    {
+      "name": "crash.zip.part017",
+      "size": 10485760,
+      "md5": "8963dd0b85e64616013ca26379d3f80c"
+    },
+    {
+      "name": "crash.zip.part018",
+      "size": 10485760,
+      "md5": "b2dfb8578980413be3a4c95e548ec5b9"
+    },
+    {
+      "name": "crash.zip.part019",
+      "size": 10485760,
+      "md5": "c134cebaaedd1d7c1f2a9897b6d8a000"
+    },
+    {
+      "name": "crash.zip.part020",
+      "size": 10485760,
+      "md5": "043b5b8bce3fe3899215847ade4b1381"
+    },
+    {
+      "name": "crash.zip.part021",
+      "size": 10485760,
+      "md5": "112c1ee65f56622d4bfad79b7dcef515"
+    },
+    {
+      "name": "crash.zip.part022",
+      "size": 10485760,
+      "md5": "cc720435b57990f649d426f1e38853b6"
+    },
+    {
+      "name": "crash.zip.part023",
+      "size": 10485760,
+      "md5": "6aaad7fe5bd5588ab4b7c5107a826086"
+    },
+    {
+      "name": "crash.zip.part024",
+      "size": 10485760,
+      "md5": "b08e1b3742e1b2f3f08716ad7fa0f321"
+    },
+    {
+      "name": "crash.zip.part025",
+      "size": 10485760,
+      "md5": "f636154a3c540f26d80ef302a63012ee"
+    },
+    {
+      "name": "crash.zip.part026",
+      "size": 10485760,
+      "md5": "c4a5ea7f4c81dfd8a3ca950c04f6c165"
+    },
+    {
+      "name": "crash.zip.part027",
+      "size": 10485760,
+      "md5": "2db11ee1d87781367c8c12a8538b9e7c"
+    },
+    {
+      "name": "crash.zip.part028",
+      "size": 10485760,
+      "md5": "b70562d1197c4e9b5f4523e82bd716a2"
+    },
+    {
+      "name": "crash.zip.part029",
+      "size": 10485760,
+      "md5": "96c72e65c8abecab475885fe6d48f680"
+    },
+    {
+      "name": "crash.zip.part030",
+      "size": 10485760,
+      "md5": "b9142b07ae69219218281bac6ee86f78"
+    },
+    {
+      "name": "crash.zip.part031",
+      "size": 10485760,
+      "md5": "3e13d475bc48e210f2dbf99bb188a0ed"
+    },
+    {
+      "name": "crash.zip.part032",
+      "size": 10485760,
+      "md5": "8a733f884f28781e6b21601f502ad879"
+    },
+    {
+      "name": "crash.zip.part033",
+      "size": 10485760,
+      "md5": "b40ed778da1d6b19ee48858fd89ccf7a"
+    },
+    {
+      "name": "crash.zip.part034",
+      "size": 10485760,
+      "md5": "9fe99a6bcc126ff3ad4a7f51eea35345"
+    },
+    {
+      "name": "crash.zip.part035",
+      "size": 10485760,
+      "md5": "2d1e0f45b9da54f9e2a0e75e77804814"
+    },
+    {
+      "name": "crash.zip.part036",
+      "size": 10485760,
+      "md5": "6757f3d4aa156c0c15ec6b590f980b86"
+    },
+    {
+      "name": "crash.zip.part037",
+      "size": 10485760,
+      "md5": "5655ce188b2f84d027acc7c531156bdf"
+    },
+    {
+      "name": "crash.zip.part038",
+      "size": 10485760,
+      "md5": "f5626c907789f4e5ef9a3c497d9431cf"
+    },
+    {
+      "name": "crash.zip.part039",
+      "size": 10485760,
+      "md5": "c5e79a2529ea47b3f1c2f1e4e6b79740"
+    },
+    {
+      "name": "crash.zip.part040",
+      "size": 10485760,
+      "md5": "60ba54796c1351e401c45d2d08095e0c"
+    },
+    {
+      "name": "crash.zip.part041",
+      "size": 10485760,
+      "md5": "fd4999517a08a41bacefba1a569b2905"
+    },
+    {
+      "name": "crash.zip.part042",
+      "size": 10485760,
+      "md5": "35fc3dd4abbecaee64b0e269a54a9a4a"
+    },
+    {
+      "name": "crash.zip.part043",
+      "size": 10485760,
+      "md5": "cdefdb43f74b975cc55d722d4a769dba"
+    },
+    {
+      "name": "crash.zip.part044",
+      "size": 10485760,
+      "md5": "1cd3f00e3ab62255e5653247395eb3c4"
+    },
+    {
+      "name": "crash.zip.part045",
+      "size": 10485760,
+      "md5": "2783faa4b139d699a0459f696b04dd86"
+    },
+    {
+      "name": "crash.zip.part046",
+      "size": 10485760,
+      "md5": "c133e2ceacac799fe5c17de2d32aee44"
+    },
+    {
+      "name": "crash.zip.part047",
+      "size": 10485760,
+      "md5": "2c7073ff5180fe8b4e13187e3cdae2c4"
+    },
+    {
+      "name": "crash.zip.part048",
+      "size": 10485760,
+      "md5": "7ef043f492f4c7d957e60f07c028f56d"
+    },
+    {
+      "name": "crash.zip.part049",
+      "size": 10485760,
+      "md5": "a633c34f4a7d5e1b711fb990af27fa2f"
+    },
+    {
+      "name": "crash.zip.part050",
+      "size": 10485760,
+      "md5": "988f910b7c380d8fca1805d8ffccae8d"
+    },
+    {
+      "name": "crash.zip.part051",
+      "size": 9715288,
+      "md5": "6403fc773eb813aad72033feec65e8c6"
+    }
+  ],
+  "system": "psx"
+}

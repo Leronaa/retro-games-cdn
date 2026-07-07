@@ -1,0 +1,25 @@
+{
+  "name": "Super Mario Kart",
+  "file": "supermariokart.smc",
+  "size": 524800,
+  "md5": "8b13d7d413545582099ab35298405417",
+  "partSize": 262144,
+  "parts": [
+    {
+      "name": "supermariokart.smc.part000",
+      "size": 262144,
+      "md5": "56db2ceeb0fafb2dc268a7c589b787f7"
+    },
+    {
+      "name": "supermariokart.smc.part001",
+      "size": 262144,
+      "md5": "7d4ae57fe4ceab87aa5603fd0600a344"
+    },
+    {
+      "name": "supermariokart.smc.part002",
+      "size": 512,
+      "md5": "4dd072930e31f47a91558b15209e373f"
+    }
+  ],
+  "system": "snes"
+}
