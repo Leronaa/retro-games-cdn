@@ -1,0 +1,35 @@
+{
+  "name": "Donkey Kong Country",
+  "file": "donkeykongcountry.smc",
+  "size": 4194816,
+  "md5": "0162c6040a7ebc4d8fce3ad556e6313d",
+  "partSize": 1048576,
+  "parts": [
+    {
+      "name": "donkeykongcountry.smc.part000",
+      "size": 1048576,
+      "md5": "54dfb19de686486135f2cd586dad59f5"
+    },
+    {
+      "name": "donkeykongcountry.smc.part001",
+      "size": 1048576,
+      "md5": "c36117f9c168bb3fa60a6b4068df3387"
+    },
+    {
+      "name": "donkeykongcountry.smc.part002",
+      "size": 1048576,
+      "md5": "b4fba5047b61396afbbf9df38a05d214"
+    },
+    {
+      "name": "donkeykongcountry.smc.part003",
+      "size": 1048576,
+      "md5": "f094f06720a6d7050ac14ad85a9ca9cb"
+    },
+    {
+      "name": "donkeykongcountry.smc.part004",
+      "size": 512,
+      "md5": "a178970ec80f9fe9f127ab73f0a4245a"
+    }
+  ],
+  "system": "snes"
+}
